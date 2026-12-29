@@ -5817,11 +5817,11 @@ end
 -- AUDIO IDS
 ------------------------------------------------
 local customLibraryId = cacheGitSound(
-    "https://github.com/cakmay227-svg/Arctic-Mode-Scripts/raw/refs/heads/main/lv_0_20260606195016.mp3?raw=true"
+    "https://github.com/8j1n6w3p5r/Arctic-Mode-Scripts/raw/refs/heads/main/lv_0_20260606195016.mp3?raw=true"
 )
 
 local customSeekId = cacheGitSound(
-    "https://github.com/cakmay227-svg/Arctic-Mode-Scripts/raw/refs/heads/main/lv_0_20260606194023.mp3?raw=true",
+    "https://github.com/8j1n6w3p5r/Arctic-Mode-Scripts/raw/refs/heads/main/lv_0_20260606194023.mp3?raw=true",
     "SeekMusic"
 )
 
